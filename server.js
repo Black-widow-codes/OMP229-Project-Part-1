@@ -1,6 +1,6 @@
-
 const express = require("express");
 const cors = require("cors");
+const path = require("path");
 const connectDB = require("./config/db");
 const userRoutes = require("./routes/userRoutes");
 const taskRoutes = require("./routes/taskRoutes");
@@ -12,18 +12,34 @@ const app = express();
 // Middleware
 app.use(cors());
 app.use(express.json());
-// User API routes
+
+// API routes
 app.use("/api/users", userRoutes);
-// Task API routes
 app.use("/api/tasks", taskRoutes);
 
-// Test route
-app.get("/", (req, res) => {
+// API health check
+app.get("/api/health", (req, res) => {
   res.json({
     message: "Welcome to MyTask API",
     status: "Server is running"
   });
 });
+
+// Serve React frontend in production
+if (process.env.NODE_ENV === "production") {
+  app.use(express.static(path.join(__dirname, "client", "dist")));
+
+  app.get(/^(?!\/api(?:\/|$)).*/, (req, res) => {
+    res.sendFile(path.join(__dirname, "client", "dist", "index.html"));
+  });
+} else {
+  app.get("/", (req, res) => {
+    res.json({
+      message: "Welcome to MyTask API",
+      status: "Server is running"
+    });
+  });
+}
 
 const PORT = process.env.PORT || 5000;
 
