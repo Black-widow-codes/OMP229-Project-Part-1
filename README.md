@@ -94,3 +94,11 @@ The `Project Screenshots` folder contains evidence of database connectivity, Mon
 COMP229 Project Part 1 — First functional backend release.
 
 The user interface is represented by wireframes in the External Design Document (EDD) Version 1.
+
+## Project Links
+
+- GitHub: https://github.com/Black-widow-codes/OMP229-Project-Part-1
+
+- Live Application: https://my-task-4y7w.onrender.com
+
+- Trello Board: https://trello.com/b/KBywc6fB/mytask-comp229-agile-project
