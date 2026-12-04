@@ -13,3 +13,12 @@ npm-debug.log*
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Production build output
+dist/
+
+# Temporary backup files
+*.backup
+
+# Local project submission artifacts
+*.mp4
