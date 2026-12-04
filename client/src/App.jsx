@@ -57,6 +57,10 @@ function Home({ user }) {
           Create tasks, set due dates, monitor progress, and
           stay organized in one convenient place.
         </p>
+	<p className="home-description">
+  Stay productive, manage your priorities, and accomplish
+  your daily goals with MyTask.
+</p>
 
         <div className="home-actions">
           {user ? (
