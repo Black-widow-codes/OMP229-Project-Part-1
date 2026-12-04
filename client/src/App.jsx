@@ -41,11 +41,14 @@ function Home({ user }) {
   return (
     <section className="home-page">
       <div className="home-hero">
-        <img
-          src="/mytask-logo.png"
-          alt="MyTask Personal Task Manager"
-          className="home-logo"
-        />
+       <img
+  src="/mytask-logo.png"
+  alt="MyTask Personal Task Manager"
+  className="home-logo"
+  width={1169}
+  height={383}
+  fetchPriority="high"
+/>
 
         <h1>Organize Your Tasks. Achieve Your Goals.</h1>
 
@@ -264,7 +267,15 @@ useEffect(() => {
   return (
     <BrowserRouter>
       <header className="header">
-        <NavLink to="/" className="brand"><img src="/mytask-logo.png" alt="MyTask" className="nav-logo" /></NavLink>
+       <NavLink to="/" className="brand">
+  <img
+    src="/mytask-logo.png"
+    alt="MyTask"
+    className="nav-logo"
+    width={1169}
+    height={383}
+  />
+</NavLink>
         <nav>
           <NavLink to="/" end>Home</NavLink>
           {user ? (
