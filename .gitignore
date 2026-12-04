@@ -22,3 +22,9 @@ dist/
 
 # Local project submission artifacts
 *.mp4
+
+# Automated testing artifacts
+coverage/
+client/cypress/screenshots/
+client/cypress/videos/
+client/cypress/downloads/

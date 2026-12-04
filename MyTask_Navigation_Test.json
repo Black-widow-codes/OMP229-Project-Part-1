@@ -1,0 +1,118 @@
+{
+    "title": "MyTask_Navigation_Test",
+    "selectorAttribute": "data-test",
+    "steps": [
+        {
+            "type": "setViewport",
+            "width": 936,
+            "height": 945,
+            "deviceScaleFactor": 1,
+            "isMobile": false,
+            "hasTouch": false,
+            "isLandscape": false
+        },
+        {
+            "type": "navigate",
+            "url": "http://localhost:5173/",
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "http://localhost:5173/",
+                    "title": "client"
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "header a:nth-of-type(2)"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/header/nav/a[2]"
+                ],
+                [
+                    "pierce/header a:nth-of-type(2)"
+                ],
+                [
+                    "aria/Sign Up"
+                ],
+                [
+                    "text/Sign Up"
+                ]
+            ],
+            "offsetY": 0.25,
+            "offsetX": 34.25
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "a:nth-of-type(3)"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/header/nav/a[3]"
+                ],
+                [
+                    "pierce/a:nth-of-type(3)"
+                ],
+                [
+                    "aria/Sign In"
+                ],
+                [
+                    "text/Sign In"
+                ]
+            ],
+            "offsetY": 11.25,
+            "offsetX": 22.328125
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "nav > a:nth-of-type(1)"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/header/nav/a[1]"
+                ],
+                [
+                    "pierce/nav > a:nth-of-type(1)"
+                ],
+                [
+                    "aria/Home"
+                ],
+                [
+                    "text/Home"
+                ]
+            ],
+            "offsetY": 8.25,
+            "offsetX": 19.9375
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "a.home-primary-button"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/main/section/div[1]/div/a[1]"
+                ],
+                [
+                    "pierce/a.home-primary-button"
+                ],
+                [
+                    "aria/Get Started"
+                ],
+                [
+                    "text/Get Started"
+                ]
+            ],
+            "offsetY": 31.453125,
+            "offsetX": 79.796875
+        }
+    ]
+}
